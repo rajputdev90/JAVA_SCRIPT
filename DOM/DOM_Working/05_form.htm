@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form </h1>
+    <form action="">
+        <fieldset>
+            <legend>Contact</legend>
+            <div>
+                <label for="name">Name: </label>
+                <input type="text" placeholder="Dev">
+            </div><br>
+            <div>
+                <label for="number">Number: </label>
+                <input type="number" placeholder="9027xxxx5">
+            </div><br>
+            <div>
+                <label for="email">Email: </label>
+                <input type="text" placeholder="devrajxxx@gmail.com">
+            </div>
+        </fieldset><br>
+        <fieldset>
+            <legend>Address</legend>
+            <div>
+                <label for="name">Street: </label>
+                <input type="text" placeholder="CivilLine">
+            </div><br>
+            <div>
+                <label for="name">City: </label>
+                <input type="text" placeholder="Bijnor">
+            </div>
+        </fieldset><br>
+        <Button>Submit</Button>
+    </form>
+
+
+
+
+
+    <script>
+
+        let form = document.querySelector("form")
+        let btn = document.querySelector("button")
+
+        form.addEventListener("submit", (e)=>{
+            e.preventDefault() // prevent load from submit button
+            console.log(form[1].value);
+            console.log(form[2].value);
+            console.log(form[3].value);
+            console.log(form[5].value);
+            console.log(form[6].value);
+            
+        })
+        
+// ----------------------------------> Project 04
+// ----------------------------------> Project 04
+// ----------------------------------> Project 04
+    </script>
+</body>
+</html>

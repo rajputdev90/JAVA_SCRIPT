@@ -1,0 +1,31 @@
+*{
+            margin: 0;
+            width: 0;
+        }
+        main{
+            height: 100vh;
+            width: 100vw;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap:70px;
+
+        }
+        .container{
+            position: relative;
+            margin-top: 40px;
+            height: 600px;
+            width: 1000px;
+            background-color: rgb(0, 0, 0);
+            border: 6px solid snow;
+            overflow: auto;
+        }
+        button{
+            width: 300px;
+            height: 60px;
+            font-size: 30px;
+        }
+        .container h1{
+            position: absolute
+        }
