@@ -77,7 +77,7 @@
 
 // //--------------------------------------for in (in obj )
 // // access the index value of array(in array)
-// // for in in obj is udes to access the keys 
+// // for in in obj is used to access the keys 
 // for(let i in Student){
 //     console.log([i]);
     

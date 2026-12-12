@@ -66,13 +66,13 @@
 
 // neeche wale sab loops use krte hai
 //3. map()- length mai change nhi krta
-// let arr = [1,2,7,3,4,5,6,7,8,9,10]
-// let res = arr.map((value,index)=>{
-//     console.log(index);
+let arr = [1,2,7,3,4,5,6,7,8,9,10]
+let res = arr.map((value,index)=>{
+    // console.log(index);
 
-//     return value===7
-// })
-// console.log(res);
+    return value===7
+})
+console.log(res);
 
 //4. filter()- it can reduces the array length
 // let arr = [1,2,7,3,4,7,5,6,7,8,9,10]
